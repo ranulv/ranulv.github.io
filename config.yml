@@ -74,6 +74,8 @@ params:
           url: https://github.com/ranulv
         - name: LinkedIn 
           url: https://www.linkedin.com/in/ranul-vithanage/
+        - name: Google Scholar
+          url: "https://scholar.google.com/citations?user=O97HracAAAAJ&hl"
 
     assets:
         favicon: /favicon.svg
