@@ -12,6 +12,10 @@
     display: block;
 }
 
+.nav.home-nav {
+    justify-content: flex-end;
+}
+
 .logo,
 #menu {
     display: flex;

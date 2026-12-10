@@ -9,7 +9,6 @@ roles:
     location: London, UK
     dates: October 2025 – Present
     current: true
-    summary: "Supporting teaching across robotics, artificial intelligence, and the mathematical foundations of computing."
     courses:
       - Human-Robot Interaction
       - Mathematics for Machine Learning
@@ -24,9 +23,6 @@ roles:
     department: Department of Mechanical Engineering
     location: Moratuwa, Sri Lanka
     dates: January 2025 – July 2025
-    summary: 
-    highlights:
-      
 education:
   - degree: PhD in Computing
     focus: Human-Robot Interaction

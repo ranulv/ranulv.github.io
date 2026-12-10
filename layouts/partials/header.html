@@ -40,7 +40,8 @@
 {{- end }}
 
 <header class="header">
-    <nav class="nav">
+    <nav class="nav{{ if .IsHome }} home-nav{{ end }}">
+        {{- if not .IsHome }}
         <div class="logo">
             {{- $label_text := (site.Params.label.text | default site.Title) }}
             {{- if site.Title }}
@@ -101,8 +102,10 @@
                 {{- end }}
             </div>
         </div>
+        {{- end }}
         {{- $currentPage := . }}
         <ul id="menu">
+            {{- if not .IsHome }}
             {{- range site.Menus.main }}
             {{- $menu_item_url := (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL) ) | absLangURL }}
             {{- $page_url:= $currentPage.Permalink | absLangURL }}
@@ -125,6 +128,7 @@
                     {{- end }}
                 </a>
             </li>
+            {{- end }}
             {{- end }}
             {{- if (not site.Params.disableThemeToggle) }}
             <li class="theme-menu-item">

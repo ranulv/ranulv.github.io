@@ -16,11 +16,11 @@
         <h3>{{ .title }}</h3>
         <p class="experience-institution">{{ .institution }}</p>
         <p class="experience-meta">{{ .department }} · {{ .location }}</p>
-        <p class="experience-summary">{{ .summary }}</p>
+        {{ with .summary }}<p class="experience-summary">{{ . }}</p>{{ end }}
         {{ with .highlights }}<ul class="experience-highlights">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
         {{ with .courses }}
         <details class="experience-courses">
-          <summary>Teaching modules <span>{{ len . }}</span></summary>
+          <summary>Modules supported <span>{{ len . }}</span></summary>
           <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
         </details>
         {{ end }}
